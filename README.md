@@ -96,4 +96,10 @@
 
 ![](screenshot/w04_order_counts.webp)
 
+### 第 5 周第 1 题　亚洲顾客视图
+
+**SQL**　见 [`sql/w05_asia_view.sql`](sql/w05_asia_view.sql)。
+
+![](screenshot/w05_asia_view.webp)
+
 
