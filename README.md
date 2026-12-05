@@ -104,7 +104,7 @@
 
 ### 第 7 周第 3 题　只读审计角色
 
-**SQL**　见 [`sql/w07_auditor_admin.sql`](sql/w05_asia_view.sql)。
+**SQL**　见 [`sql/w07_auditor_admin.sql`](sql/w07_auditor_admin.sql)。
 
 ![](screenshot/w07_auditor_admin.webp)
 
@@ -112,4 +112,12 @@
 
 ![](screenshot/w07_auditor_verify_02.webp)
 
+### 第 8 周第 2 题　实体完整性违约处理
 
+**SQL**　见 [`sql/w08_entity_integrity.sql`](sql/w08_entity_integrity.sql)。
+
+![](screenshot/w08_entity_integrity_01.webp)
+
+![](screenshot/w08_entity_integrity_02.webp)
+
+![](screenshot/w08_entity_integrity_03.webp)
