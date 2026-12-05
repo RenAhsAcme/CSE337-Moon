@@ -68,4 +68,12 @@
 | ------- | ------------- |
 | 305     | Alex Chen     |
 
+### 任务 7　库存预警触发器设计
+
+**SQL**　见 [`sql/07_trigger.sql`](sql/07_trigger.sql)。
+
+![](screenshot/07_trigger_01.webp)
+
+![](screenshot/07_trigger_02.webp)
+
 
