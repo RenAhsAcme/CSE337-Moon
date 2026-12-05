@@ -76,4 +76,12 @@
 
 ![](screenshot/07_trigger_02.webp)
 
+##  三、每周探索实验
+
+### 第 2 周第 3 题　完整购买流程
+
+**SQL**　见 [`sql/w02_purchase.sql`](sql/02_purchase.sql)。
+
+![](screenshot/w02_purchase.webp)
+
 
