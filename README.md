@@ -48,4 +48,12 @@
 
 为 `Nation.regionkey` 的外键设置 `ON DELETE CASCADE` 后，删除 `Region` 中的某条地区记录时，MySQL 会自动删除 `Nation` 中引用该地区的所有国家记录。如果待删除的国家仍被 `Supplier` 或 `Customer` 通过限制删除的外键引用，整条删除语句会失败。
 
+### 任务 5　聚合统计与分组查询
+
+**SQL**　见 [`sql/05_queries.sql`](sql/05_queries.sql)。
+
+| nation_name | supplier_count | part_type_count | total_available_qty | avg_supply_cost |
+| ----------- | --------------:| ---------------:| -------------------:| ---------------:|
+| CHINA       | 2              | 2               | 658                 | 95.000000       |
+
 
