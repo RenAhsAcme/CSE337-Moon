@@ -102,4 +102,14 @@
 
 ![](screenshot/w05_asia_view.webp)
 
+### 第 7 周第 3 题　只读审计角色
+
+**SQL**　见 [`sql/w07_auditor_admin.sql`](sql/w05_asia_view.sql)。
+
+![](screenshot/w07_auditor_admin.webp)
+
+![](screenshot/w07_auditor_verify_01.webp)
+
+![](screenshot/w07_auditor_verify_02.webp)
+
 
