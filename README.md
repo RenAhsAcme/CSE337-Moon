@@ -42,4 +42,10 @@
 | ![](screenshot/03_constraint_errors_04.webp) | 插入零售价为 0 的零件                 | 3819         | `CK_Part_Price` 要求零售价大于 0。                          |
 | ![](screenshot/03_constraint_errors_05.webp) | 插入库存为 -1 的供货组合 `(102, 202)` | 3819         | 新组合的两个外键均有效，负库存违反 `CK_PartSupp_AvailQty`。 |
 
+### 任务 4　级联删除设计
+
+**SQL**　`CONSTRAINT FK_Nation_Region FOREIGN KEY (regionkey) REFERENCES Region (regionkey) ON DELETE CASCADE`
+
+为 `Nation.regionkey` 的外键设置 `ON DELETE CASCADE` 后，删除 `Region` 中的某条地区记录时，MySQL 会自动删除 `Nation` 中引用该地区的所有国家记录。如果待删除的国家仍被 `Supplier` 或 `Customer` 通过限制删除的外键引用，整条删除语句会失败。
+
 
