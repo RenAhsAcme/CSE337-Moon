@@ -84,4 +84,10 @@
 
 ![](screenshot/w02_purchase.webp)
 
+###  第 3 周第 4 题　各国供应商数量
+
+**SQL**　见 [`sql/w03_suppliers.sql`](sql/02_suppliers.sql)。
+
+![](screenshot/w03_suppliers.webp)
+
 
