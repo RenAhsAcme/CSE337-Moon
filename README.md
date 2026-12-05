@@ -80,14 +80,20 @@
 
 ### 第 2 周第 3 题　完整购买流程
 
-**SQL**　见 [`sql/w02_purchase.sql`](sql/02_purchase.sql)。
+**SQL**　见 [`sql/w02_purchase.sql`](sql/w02_purchase.sql)。
 
 ![](screenshot/w02_purchase.webp)
 
 ###  第 3 周第 4 题　各国供应商数量
 
-**SQL**　见 [`sql/w03_suppliers.sql`](sql/02_suppliers.sql)。
+**SQL**　见 [`sql/w03_suppliers.sql`](sql/w03_suppliers.sql)。
 
 ![](screenshot/w03_suppliers.webp)
+
+### 第 4 周第 3 题　多次下单的顾客
+
+**SQL**　见 [`sql/w04_order_counts.sql`](sql/w04_order_counts.sql)。
+
+![](screenshot/w04_order_counts.webp)
 
 
