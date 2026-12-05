@@ -30,4 +30,16 @@
 
 顾客林青（301）对应订单 401 和 402。光模块（101）由华为（201）和海星电子（202）供应，其中组合 `(101, 202)` 的库存为 8。供应商和顾客覆盖中国、日本、德国和美国，分别位于亚洲、欧洲和美洲。![](screenshot/02_seed.webp)
 
+### 任务 3　完整性约束冲突
+
+**SQL**　见 [`sql/03_constraint_errors.sql`](sql/03_constraint_errors.sql)。
+
+| 截图                                         | 操作                                  | MySQL 错误号 | 原因                                                        |
+| -------------------------------------------- | ------------------------------------- | ------------:| ----------------------------------------------------------- |
+| ![](screenshot/03_constraint_errors_01.webp) | 向 `Region` 再插入地区编号 1          | 1062         | 该主键已存在，违反主键唯一性。                              |
+| ![](screenshot/03_constraint_errors_02.webp) | 插入地区编号为 9999 的 `Nation` 记录  | 1452         | `Region` 中没有对应父行，违反 `FK_Nation_Region`。          |
+| ![](screenshot/03_constraint_errors_03.webp) | 删除地区 901                          | 1451         | 国家 901 仍引用该地区，外键拒绝删除父行。                   |
+| ![](screenshot/03_constraint_errors_04.webp) | 插入零售价为 0 的零件                 | 3819         | `CK_Part_Price` 要求零售价大于 0。                          |
+| ![](screenshot/03_constraint_errors_05.webp) | 插入库存为 -1 的供货组合 `(102, 202)` | 3819         | 新组合的两个外键均有效，负库存违反 `CK_PartSupp_AvailQty`。 |
+
 
